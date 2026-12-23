@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm BYISHIMO NGOGA Blaise 👋
 
-<!--
-**BYISHIMO-NGOGA-Blaise/BYISHIMO-NGOGA-Blaise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student at **Adventist University of Central Africa (AUCA)**.
 
-Here are some ideas to get you started:
+I build practical applications across both frontend and backend, with a focus on clean code, reliable functionality, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+
+- Frontend development
+- Backend development
+- Software engineering fundamentals
+- Turning ideas into useful applications
+
+## Tech & Tools
+
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Frontend and backend development
+
+## Currently
+
+- Studying software engineering at AUCA
+- Improving my full-stack development skills
+- Building projects and learning through hands-on practice
+
+## Let’s Connect
+
+- GitHub: [@BYISHIMO-NGOGA-Blaise](https://github.com/BYISHIMO-NGOGA-Blaise)
+
+Thanks for visiting my profile — feel free to explore my repositories and projects.
