@@ -30,6 +30,7 @@ Based on the languages used in my repositories:
 
 ## Connect
 
+- Portfolio: [portfolio-ngogablaise.netlify.app](https://portfolio-ngogablaise.netlify.app/)
 - GitHub: [@BYISHIMO-NGOGA-Blaise](https://github.com/BYISHIMO-NGOGA-Blaise)
 
 Thanks for visiting my profile — feel free to explore my repositories and projects.
